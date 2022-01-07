@@ -23,3 +23,39 @@
 - Class names should follow the UpperCaseCamelCase convention
 - Python's built-in classes, however are typically lowercase words
 - Exception classes should end in "Error"
+
+
+#  5. Global (module-level) Variables
+- Global variables should be all lowercase
+- Words in a global variable name should be separated by an underscore
+
+
+# 6. Instance Variables
+- Instance variable names should be all lower case
+- Words in an instance variable name should be separated by an underscore
+- Non-public instance variables should begin with a single underscore
+- If an instance name needs to be mangled, two underscores may begin its name
+
+
+# 7. Methods
+- Method names should be all lower case
+- Words in an method name should be separated by an underscore
+- Non-public method should begin with a single underscore
+- If a method name needs to be mangled, two underscores may begin its name
+
+
+# 8. Method Arguments
+- Instance methods should have their first argument named 'self'.
+- Class methods should have their first argument named 'cls'
+
+
+# 9. Functions
+- Function names should be all lower case
+- Words in a function name should be separated by an underscore
+
+
+# 10. Constants
+- Constant names must be fully capitalized
+- Words in a constant name should be separated by an underscore
+
+More info on: https://www.python.org/dev/peps/pep-0008/#naming-conventions
